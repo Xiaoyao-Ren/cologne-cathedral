@@ -1,6 +1,6 @@
 # Light and Stone · Cologne Cathedral
 
-**A minute inside the Kölner Dom** · Blender 4.5 LTS · [中文](#中文)
+[![Original work under CC BY-NC-SA 4.0](docs/license.svg)](#license) · **A minute inside the Kölner Dom** · Blender 4.5 LTS · [中文](#中文)
 
 https://github.com/user-attachments/assets/7f746e16-84d7-44a3-9f4b-23d2ea1275c6
 
@@ -83,6 +83,14 @@ The model uses Geobasis NRW survey data, Poly Haven skies and surfaces, Clevelan
 
 See [**Credits and source licences**][credits] for names, original works, links and changes. Retain the relevant credits when sharing. Adapted CC BY-SA image layers keep their respective licences.
 
+## License
+
+© 2026 Xiaoyao-Ren · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+You may share and adapt the original work for noncommercial purposes. When sharing, credit **Xiaoyao-Ren**, link to [this project](https://github.com/Xiaoyao-Ren/cologne-cathedral) and the licence, and indicate any changes. Share adaptations under the same terms or a compatible licence permitted by the [full licence](LICENSE). Commercial use of the covered work requires separate permission unless otherwise allowed by law.
+
+This grant covers only the original contributions Xiaoyao-Ren can license independently, including those in the Blender file, images, film and documentation. [Third-party materials and their adapted layers][credits] retain their applicable terms. Public-domain material remains in the public domain.
+
 ---
 
 ## 中文
@@ -148,6 +156,14 @@ See [**Credits and source licences**][credits] for names, original works, links 
 模型使用了 Geobasis NRW 的测绘数据、Poly Haven 的天空与表面材质、克利夫兰艺术博物馆的开放馆藏，以及维基共享资源的摄影作品。管风琴演奏依据 [1906 年《The English Hymnal》第 19 首](https://hymnary.org/hymn/EH1906/19)中的德国曲调《Es ist ein Ros entsprungen》，和声主要出自 Michael Praetorius。
 
 作者、作品、来源、许可及改动说明详见[**素材与署名**][credits]。分享时请保留相应署名。按 CC BY-SA 许可改编的图像层分别沿用各自的许可。
+
+### 许可协议
+
+© 2026 Xiaoyao-Ren · [CC BY-NC-SA 4.0 署名—非商业性使用—相同方式共享](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
+
+你可以出于非商业目的分享和改编原创内容。分享时请署名 **Xiaoyao-Ren**，附上[项目来源](https://github.com/Xiaoyao-Ren/cologne-cathedral)和许可链接，并注明改动。公开分享改编作品时，请沿用相同许可，或采用[许可全文](LICENSE)允许的兼容许可。除法律另有允许外，商用本授权涵盖的内容需另行取得许可。
+
+本授权仅涵盖 Xiaoyao-Ren 有权独立授权的原创部分，包括 Blender 文件、图片、影片和文档中的相应内容。[第三方素材及其改编层][credits]继续适用各自的条款。公有领域素材仍属公有领域。
 
 [model]: https://github.com/Xiaoyao-Ren/cologne-cathedral/releases/download/v1.0.0/Cologne-Cathedral.blend
 [film]: https://github.com/Xiaoyao-Ren/cologne-cathedral/releases/download/v1.0.0/Light-and-Stone-4K60.mp4
